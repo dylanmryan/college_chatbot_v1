@@ -1,26 +1,97 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #f3eee3;
+  --foreground: #1a2725;
+  --paper: #fbf8f1;
+  --ink-soft: #3c4c48;
+  --card: rgba(255, 253, 247, 0.76);
+  --line: rgba(33, 60, 53, 0.14);
+  --teal: #0f766e;
+  --teal-deep: #164e4a;
+  --rust: #b45309;
+  --mist: rgba(15, 118, 110, 0.08);
+  --sun: rgba(245, 158, 11, 0.16);
+  --font-sans: "Avenir Next", "Segoe UI", "Trebuchet MS", sans-serif;
+  --font-serif: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", serif;
+  --font-mono: "SFMono-Regular", "Menlo", "Consolas", monospace;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-paper: var(--paper);
+  --color-card: var(--card);
+  --color-line: var(--line);
+  --color-ink-soft: var(--ink-soft);
+  --color-teal: var(--teal);
+  --color-teal-deep: var(--teal-deep);
+  --color-rust: var(--rust);
+  --color-mist: var(--mist);
+  --color-sun: var(--sun);
+  --font-sans: var(--font-sans);
+  --font-serif: var(--font-serif);
+  --font-mono: var(--font-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+* {
+  box-sizing: border-box;
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-image:
+    radial-gradient(circle at top left, rgba(15, 118, 110, 0.12), transparent 30%),
+    radial-gradient(circle at top right, rgba(180, 83, 9, 0.14), transparent 26%),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.42), transparent 30%);
+  font-family: var(--font-sans);
+}
+
+a {
+  color: inherit;
+}
+
+::selection {
+  background: rgba(15, 118, 110, 0.2);
+}
+
+.card-shadow {
+  box-shadow: 0 20px 80px rgba(20, 45, 42, 0.09);
+}
+
+.fine-grid {
+  background-image:
+    linear-gradient(to right, rgba(15, 118, 110, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(15, 118, 110, 0.06) 1px, transparent 1px);
+  background-size: 22px 22px;
+}
+
+.status-pill {
+  border: 1px solid rgba(15, 118, 110, 0.18);
+  background: rgba(15, 118, 110, 0.08);
+}
+
+.status-pill[data-status="cannot_verify"] {
+  border-color: rgba(180, 83, 9, 0.2);
+  background: rgba(180, 83, 9, 0.12);
+}
+
+.status-pill[data-status="needs_clarification"] {
+  border-color: rgba(217, 119, 6, 0.2);
+  background: rgba(245, 158, 11, 0.14);
+}
+
+.prose-answer p + p {
+  margin-top: 0.875rem;
+}
+
+.prose-answer ul {
+  margin-top: 0.875rem;
+  list-style: disc;
+  padding-left: 1.2rem;
+}
+
+.prose-answer li + li {
+  margin-top: 0.35rem;
 }
