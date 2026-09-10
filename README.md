@@ -27,7 +27,7 @@ An accuracy-first Next.js demo for a college-process chatbot that only answers f
   - extracting volatile fact tables
   - verifying volatile pages
   - running a golden evaluation set
-- A Postgres + `pgvector` schema draft in [db/schema.sql](/Users/dylanryan/Desktop/Portfolio Projects/codex1/db/schema.sql)
+- A Postgres + `pgvector` schema draft in [db/schema.sql](db/schema.sql)
 
 ## Verified v1 scope
 
@@ -54,12 +54,12 @@ The demo intentionally refuses:
 
 ## Project structure
 
-- [src/components/home-shell.tsx](/Users/dylanryan/Desktop/Portfolio Projects/codex1/src/components/home-shell.tsx): main product UI
-- [src/lib/chat-engine.ts](/Users/dylanryan/Desktop/Portfolio Projects/codex1/src/lib/chat-engine.ts): answer generation, refusal handling, claim verification
-- [src/lib/retrieval.ts](/Users/dylanryan/Desktop/Portfolio Projects/codex1/src/lib/retrieval.ts): evidence-pack assembly and freshness logic
-- [src/lib/data/seed.ts](/Users/dylanryan/Desktop/Portfolio Projects/codex1/src/lib/data/seed.ts): seeded official-source registry, pages, facts, chunks, citations, golden cases
-- [src/lib/worker/index.ts](/Users/dylanryan/Desktop/Portfolio Projects/codex1/src/lib/worker/index.ts): worker interfaces and golden eval
-- [tests/core.test.ts](/Users/dylanryan/Desktop/Portfolio Projects/codex1/tests/core.test.ts): parser, retrieval, refusal, and checklist coverage
+- [src/components/home-shell.tsx](src/components/home-shell.tsx): main product UI
+- [src/lib/chat-engine.ts](src/lib/chat-engine.ts): answer generation, refusal handling, claim verification
+- [src/lib/retrieval.ts](src/lib/retrieval.ts): evidence-pack assembly and freshness logic
+- [src/lib/data/seed.ts](src/lib/data/seed.ts): seeded official-source registry, pages, facts, chunks, citations, golden cases
+- [src/lib/worker/index.ts](src/lib/worker/index.ts): worker interfaces and golden eval
+- [tests/core.test.ts](tests/core.test.ts): parser, retrieval, refusal, and checklist coverage
 
 ## Getting started
 
